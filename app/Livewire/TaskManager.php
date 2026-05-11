@@ -12,7 +12,7 @@ class TaskManager extends Component
     public $editingTaskId = null;
     public $editingTitle = '';
 
-    // Modal එක සඳහා අලුත් variables
+    
     public $confirmingTaskId = null;
     public $isModalOpen = false;
 
@@ -58,7 +58,7 @@ class TaskManager extends Component
         $this->project->refresh();
     }
 
-    // Modal එක පෙන්වන්න පාවිච්චි කරන function එක
+    
     public function triggerConfirm($taskId)
     {
         $this->confirmingTaskId = $taskId;
@@ -72,7 +72,7 @@ class TaskManager extends Component
             $task->delete();
             $this->project->refresh();
         }
-        $this->isModalOpen = false; // Delete වුණාම Modal එක වහන්න
+        $this->isModalOpen = false; 
     }
 
     public function render()
